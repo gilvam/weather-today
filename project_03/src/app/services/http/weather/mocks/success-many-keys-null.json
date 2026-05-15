@@ -1,0 +1,46 @@
+{
+  "city": {
+    "name": null,
+    "country": "Brasil",
+    "admin1": "São Paulo",
+    "latitude": null,
+    "longitude": -46.63611,
+    "timezone": "America/Sao_Paulo"
+  },
+  "current": {
+    "time": "2026-05-15T08:30",
+    "temperature": null,
+    "apparentTemperature": 18.1,
+    "humidity": 85,
+    "windSpeed": 1.8,
+    "uvIndex": 0.3,
+    "precipitationProbability": 70,
+    "condition": {
+      "code": 51,
+      "text": "Garoa",
+      "icon": "drizzle",
+      "theme": "rain"
+    },
+    "isDay": null
+  },
+  "daily": [
+    {
+      "date": null,
+      "minTemperature": null,
+      "maxTemperature": 23.2,
+      "precipitationProbability": 95,
+      "uvIndexMax": 3.2,
+      "condition": {
+        "code": 55,
+        "text": null,
+        "icon": "drizzle",
+        "theme": "rain"
+      }
+    },
+    {
+      "date": "2026-05-17",
+      "condition": null
+    },
+    null
+  ]
+}

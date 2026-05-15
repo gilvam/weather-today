@@ -1,0 +1,119 @@
+{
+  "city": {
+    "name": "São Paulo",
+    "country": "Brasil",
+    "admin1": "São Paulo",
+    "latitude": -23.5475,
+    "longitude": -46.63611,
+    "timezone": "America/Sao_Paulo"
+  },
+  "current": {
+    "time": "2026-05-15T08:30",
+    "temperature": 16.9,
+    "apparentTemperature": 18.1,
+    "humidity": 85,
+    "windSpeed": 1.8,
+    "uvIndex": 0.3,
+    "precipitationProbability": 70,
+    "condition": {
+      "code": 51,
+      "text": "Garoa",
+      "icon": "drizzle",
+      "theme": "rain"
+    },
+    "isDay": true
+  },
+  "daily": [
+    {
+      "date": "2026-05-15",
+      "minTemperature": 15.6,
+      "maxTemperature": 23.2,
+      "precipitationProbability": 95,
+      "uvIndexMax": 3.2,
+      "condition": {
+        "code": 55,
+        "text": "Garoa",
+        "icon": "drizzle",
+        "theme": "rain"
+      }
+    },
+    {
+      "date": "2026-05-16",
+      "minTemperature": 15.4,
+      "maxTemperature": 25.7,
+      "precipitationProbability": 53,
+      "uvIndexMax": 5.75,
+      "condition": {
+        "code": 53,
+        "text": "Garoa",
+        "icon": "drizzle",
+        "theme": "rain"
+      }
+    },
+    {
+      "date": "2026-05-17",
+      "minTemperature": 16.5,
+      "maxTemperature": 23.9,
+      "precipitationProbability": 79,
+      "uvIndexMax": 2.4,
+      "condition": {
+        "code": 63,
+        "text": "Chuva",
+        "icon": "rain",
+        "theme": "rain"
+      }
+    },
+    {
+      "date": "2026-05-18",
+      "minTemperature": 15.6,
+      "maxTemperature": 21,
+      "precipitationProbability": 94,
+      "uvIndexMax": 4,
+      "condition": {
+        "code": 63,
+        "text": "Chuva",
+        "icon": "rain",
+        "theme": "rain"
+      }
+    },
+    {
+      "date": "2026-05-19",
+      "minTemperature": 13.9,
+      "maxTemperature": 16.5,
+      "precipitationProbability": 35,
+      "uvIndexMax": 2.2,
+      "condition": {
+        "code": 51,
+        "text": "Garoa",
+        "icon": "drizzle",
+        "theme": "rain"
+      }
+    },
+    {
+      "date": "2026-05-20",
+      "minTemperature": 13,
+      "maxTemperature": 18.5,
+      "precipitationProbability": 22,
+      "uvIndexMax": 0.85,
+      "condition": {
+        "code": 51,
+        "text": "Garoa",
+        "icon": "drizzle",
+        "theme": "rain"
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "minTemperature": 12.6,
+      "maxTemperature": 14.7,
+      "precipitationProbability": 6,
+      "uvIndexMax": 3.4,
+      "condition": {
+        "code": 3,
+        "text": "Nublado",
+        "icon": "cloud",
+        "theme": "cloudy"
+      }
+    }
+  ]
+}

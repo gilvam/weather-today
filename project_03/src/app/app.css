@@ -1,0 +1,368 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #fff;
+}
+
+.weather-shell {
+  min-height: 100dvh;
+  padding: 20px;
+  background:
+    radial-gradient(circle at 20% 5%, rgb(255 255 255 / 0.32), transparent 28rem),
+    linear-gradient(145deg, #4a96ff 0%, #66c7ef 45%, #f6b45d 100%);
+  transition: background 320ms ease;
+}
+
+.theme-cloudy {
+  background:
+    radial-gradient(circle at 16% 0%, rgb(255 255 255 / 0.24), transparent 26rem),
+    linear-gradient(145deg, #5f86aa 0%, #8aa5b9 48%, #d0d7db 100%);
+}
+
+.theme-rain {
+  background:
+    radial-gradient(circle at 18% 0%, rgb(255 255 255 / 0.15), transparent 24rem),
+    linear-gradient(145deg, #1f5f82 0%, #327794 45%, #6b8b9f 100%);
+}
+
+.theme-storm {
+  background:
+    radial-gradient(circle at 82% 10%, rgb(255 226 115 / 0.34), transparent 18rem),
+    linear-gradient(145deg, #20283b 0%, #34415c 46%, #706995 100%);
+}
+
+.theme-night {
+  background:
+    radial-gradient(circle at 78% 8%, rgb(255 255 255 / 0.2), transparent 16rem),
+    linear-gradient(145deg, #101729 0%, #24385e 52%, #405780 100%);
+}
+
+.theme-snow,
+.theme-fog {
+  background:
+    radial-gradient(circle at 18% 2%, rgb(255 255 255 / 0.42), transparent 22rem),
+    linear-gradient(145deg, #7895ad 0%, #b5c4d0 50%, #eef2f4 100%);
+}
+
+.dashboard {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+
+.topbar {
+  display: grid;
+  gap: 18px;
+  align-items: end;
+}
+
+.eyebrow,
+.condition,
+.updated,
+.section-heading p,
+.message,
+.empty-state p,
+.metric p,
+.rain {
+  color: rgb(255 255 255 / 0.78);
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  max-width: 760px;
+  font-size: clamp(2.2rem, 7vw, 5.9rem);
+  line-height: 0.95;
+  font-weight: 780;
+}
+
+.search {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  width: 100%;
+}
+
+input,
+button {
+  min-height: 48px;
+  border: 1px solid rgb(255 255 255 / 0.26);
+  border-radius: 8px;
+  color: #fff;
+  font: inherit;
+}
+
+input {
+  min-width: 0;
+  background: rgb(255 255 255 / 0.18);
+  padding: 0 14px;
+  outline: none;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16);
+}
+
+input::placeholder {
+  color: rgb(255 255 255 / 0.72);
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid rgb(255 255 255 / 0.8);
+  outline-offset: 3px;
+}
+
+button {
+  background: rgb(255 255 255 / 0.28);
+  padding: 0 18px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.message {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: rgb(82 20 20 / 0.42);
+}
+
+.empty-state,
+.hero,
+.metrics,
+.forecast {
+  margin-top: 22px;
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 0.16);
+  box-shadow: 0 24px 80px rgb(11 23 42 / 0.22);
+  backdrop-filter: blur(22px);
+}
+
+.empty-state {
+  display: grid;
+  min-height: 360px;
+  place-items: center;
+  padding: 28px;
+  text-align: center;
+}
+
+.empty-state p {
+  max-width: 440px;
+  font-size: 1.12rem;
+  line-height: 1.6;
+}
+
+.empty-icon {
+  font-size: 5rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  min-height: 310px;
+  padding: clamp(24px, 6vw, 56px);
+}
+
+.condition {
+  font-size: clamp(1.25rem, 3.5vw, 2rem);
+  font-weight: 700;
+}
+
+.temperature {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 4px;
+  line-height: 0.78;
+}
+
+.temperature span {
+  font-size: clamp(7rem, 30vw, 15rem);
+  font-weight: 220;
+}
+
+.temperature sup {
+  margin-top: 1.1rem;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+}
+
+.updated {
+  margin-top: 18px;
+  font-weight: 650;
+}
+
+.weather-icon {
+  font-size: clamp(5rem, 18vw, 12rem);
+  filter: drop-shadow(0 18px 32px rgb(0 0 0 / 0.22));
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  overflow: hidden;
+}
+
+.metric {
+  min-height: 112px;
+  padding: 18px;
+  background: rgb(255 255 255 / 0.08);
+}
+
+.metric span {
+  display: inline-grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.22);
+  font-weight: 900;
+}
+
+.metric p {
+  margin-top: 12px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.metric strong {
+  display: block;
+  margin-top: 6px;
+  font-size: clamp(1.3rem, 5vw, 2rem);
+}
+
+.forecast {
+  padding: 18px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.forecast-list {
+  display: grid;
+}
+
+.forecast-day {
+  display: grid;
+  grid-template-columns: minmax(78px, 1fr) 42px minmax(116px, 3fr) 42px 44px;
+  gap: 10px;
+  align-items: center;
+  min-height: 54px;
+  border-top: 1px solid rgb(255 255 255 / 0.18);
+}
+
+.day-name {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.day-name small {
+  font-size: 1.2rem;
+}
+
+.min,
+.max,
+.rain {
+  font-weight: 760;
+  text-align: right;
+}
+
+.min {
+  color: rgb(255 255 255 / 0.68);
+}
+
+.range {
+  position: relative;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.18);
+}
+
+.range-fill {
+  position: absolute;
+  inset-block: 0;
+  min-width: 14px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #9ad8ff, #ffe66f, #ff9c53);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (min-width: 760px) {
+  .weather-shell {
+    padding: 40px;
+  }
+
+  .topbar {
+    grid-template-columns: minmax(0, 1fr) minmax(340px, 420px);
+  }
+
+  .metrics {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .weather-shell {
+    padding: 14px;
+  }
+
+  .search,
+  .hero,
+  .section-heading {
+    grid-template-columns: 1fr;
+  }
+
+  .weather-icon {
+    justify-self: start;
+  }
+
+  .forecast-day {
+    grid-template-columns: 70px 34px minmax(86px, 1fr) 34px;
+  }
+
+  .rain {
+    display: none;
+  }
+}
