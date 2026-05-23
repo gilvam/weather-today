@@ -1,5 +1,5 @@
 {
-  "name": "project-02",
+  "name": "01-prompt-simple",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:project_02": "node dist/project_02/server/server.mjs"
+    "serve:ssr:01-prompt-simple": "node dist/01-prompt-simple/server/server.mjs"
   },
   "private": true,
   "packageManager": "npm@11.12.1",

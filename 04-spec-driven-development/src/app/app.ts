@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('project_01');
+  protected readonly title = signal('04-spec-driven-development');
 }

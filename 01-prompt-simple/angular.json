@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "project_01": {
+    "01-prompt-simple": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -64,10 +64,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "project_01:build:production"
+              "buildTarget": "01-prompt-simple:build:production"
             },
             "development": {
-              "buildTarget": "project_01:build:development"
+              "buildTarget": "01-prompt-simple:build:development"
             }
           },
           "defaultConfiguration": "development"

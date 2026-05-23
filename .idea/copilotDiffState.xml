@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/200-ok-city-found.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/200-ok-city-found.json" />
+              <option name="updatedContent" value="{&#10;  &quot;results&quot;: [&#10;    {&#10;      &quot;id&quot;: 3448439,&#10;      &quot;name&quot;: &quot;São Paulo&quot;,&#10;      &quot;latitude&quot;: -23.5475,&#10;      &quot;longitude&quot;: -46.6361,&#10;      &quot;country&quot;: &quot;Brazil&quot;&#10;    }&#10;  ],&#10;  &quot;generationtime_ms&quot;: 0.5&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/200-ok-no-results-empty-array.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/200-ok-no-results-empty-array.json" />
+              <option name="updatedContent" value="{&#10;  &quot;results&quot;: []&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/200-ok-no-results.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/200-ok-no-results.json" />
+              <option name="updatedContent" value="{}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/400-bad-request-empty-query.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/400-bad-request-empty-query.json" />
+              <option name="updatedContent" value="{&#10;  &quot;error&quot;: true,&#10;  &quot;reason&quot;: &quot;Parameter 'name' is required.&quot;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/400-bad-request-invalid-parameter.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/400-bad-request-invalid-parameter.json" />
+              <option name="updatedContent" value="{&#10;  &quot;error&quot;: true,&#10;  &quot;reason&quot;: &quot;Invalid parameter.&quot;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/400-bad-request-invalid-value.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/400-bad-request-invalid-value.json" />
+              <option name="updatedContent" value="{&#10;  &quot;error&quot;: true,&#10;  &quot;reason&quot;: &quot;Invalid timezone&quot;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/429-too-many-requests.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/429-too-many-requests.json" />
+              <option name="updatedContent" value="{&#10;  &quot;error&quot;: true,&#10;  &quot;reason&quot;: &quot;Daily API request limit exceeded.&quot;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/500-internal-server-error.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/500-internal-server-error.json" />
+              <option name="updatedContent" value="{&#10;  &quot;error&quot;: true,&#10;  &quot;reason&quot;: &quot;Internal server error&quot;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/502-bad-gateway.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/502-bad-gateway.json" />
+              <option name="updatedContent" value="{&#10;  &quot;error&quot;: true,&#10;  &quot;reason&quot;: &quot;Bad gateway&quot;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/503-service-unavailable.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/503-service-unavailable.json" />
+              <option name="updatedContent" value="{&#10;  &quot;error&quot;: true,&#10;  &quot;reason&quot;: &quot;Service temporarily unavailable&quot;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_03/src/app/services/http/mocks/504-gateway-timeout.json">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/project_03/src/app/services/http/mocks/504-gateway-timeout.json" />
+              <option name="updatedContent" value="{&#10;  &quot;error&quot;: true,&#10;  &quot;reason&quot;: &quot;Gateway timeout&quot;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

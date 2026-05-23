@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "project_02": {
+    "04-spec-driven-development": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -64,10 +64,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "project_02:build:production"
+              "buildTarget": "04-spec-driven-development:build:production"
             },
             "development": {
-              "buildTarget": "project_02:build:development"
+              "buildTarget": "04-spec-driven-development:build:development"
             }
           },
           "defaultConfiguration": "development"
