@@ -13,12 +13,6 @@
       "skillPath": "skills/angular-material/SKILL.md",
       "computedHash": "1775dea334012420545623b9c7849a29e8f7edf53d53b7f356253e7fbf2b5fbd"
     },
-    "angular-new-app": {
-      "source": "angular/skills",
-      "sourceType": "github",
-      "skillPath": "angular-new-app/SKILL.md",
-      "computedHash": "d9f712544847ab80ef7ed20043820afd275c394ca05340c2f20a0f051e35d945"
-    },
     "code-smell": {
       "source": "gilvam/skills",
       "sourceType": "github",
@@ -42,6 +36,13 @@
       "sourceType": "github",
       "skillPath": "skills/folder-structure-angular/SKILL.md",
       "computedHash": "7962e9fd8f651290a4bed5ad3d375554bb0249435fe136bce35194b23d25a720"
+    },
+    "folder-structure-backend": {
+      "source": "rodrigobranas/f_ia_m1_3",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "example_9/.agents/skills/repo-folder-structure/SKILL.md",
+      "computedHash": "9065d3678f2b44dfcd60c7837474956f43e89af70ceaca7fd2109d9dbe129428"
     },
     "http-angular": {
       "source": "gilvam/skills",
